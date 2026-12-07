@@ -65,3 +65,5 @@ minecraft      ;      https://drive.usercontent.google.com/download?id=1SzYPxHgc
 sekiro      ;    https://drive.usercontent.google.com/download?id=1-USJufodFX4LUtYuRsTNZqJjac4fV50C&export=download
 
 stranded deep     ;     https://drive.usercontent.google.com/download?id=1XNsFkfjspvtT-b9-LjNlz30pyMcwT1_m&export=download
+
+Craftopia   ;    https://drive.usercontent.google.com/download?id=1bJ_uk6ozn-01hkyJRLXF15zXYd0E5mL_&export=download
